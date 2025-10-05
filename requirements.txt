@@ -1,0 +1,7 @@
+langchain
+gradio==4.29.0
+chromadb
+sentence-transformers
+pypdf
+llama-cpp-python
+langchain-community
